@@ -1,16 +1,47 @@
-## Hi there 👋
+# Hi, I'm Manish 👋
 
-<!--
-**Manish1542545211/Manish1542545211** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🎓 About Me
 
-Here are some ideas to get you started:
+- 🎓 B.Tech CSE Student
+- 🤖 Aspiring Robotics Software Engineer
+- 🇮🇳 India
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🌱 Currently Learning
+
+- C++
+- Data Structures & Algorithms
+- Linux
+- Git & GitHub
+
+---
+
+## 🎯 Goal
+
+Build a strong foundation in robotics software engineering and become internship-ready by my 6th semester.
+
+---
+
+## 🚀 Future Technologies
+
+- ROS 2
+- OpenCV
+- Gazebo
+- SLAM
+- Computer Vision
+
+---
+
+## 📈 2026 Goals
+
+- Complete DSA in C++
+- Learn Linux and Git deeply
+- Build robotics software projects
+- Contribute consistently on GitHub
+
+---
+
+⭐ Thanks for visiting my profile!
+
+
