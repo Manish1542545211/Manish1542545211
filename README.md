@@ -1,14 +1,12 @@
 # Hi, I'm Manish 👋
 
-## 🎓 About Me
+### Aspiring Robotics Software Engineer
 
-- 🎓 B.Tech CSE Student(3rd Semster)
-- 🤖 Aspiring Robotics Software Engineer
-- 🇮🇳 India
+🎓 B.Tech CSE Student from India
 
 ---
 
-## 🌱 Currently Learning
+## 🚀 Currently Learning
 
 - C++
 - Data Structures & Algorithms
@@ -17,31 +15,31 @@
 
 ---
 
-## 🎯 Goal
+## 🎯 Career Goal
 
-Build a strong foundation in robotics software engineering and become internship-ready by my 6th semester.
+Become a Robotics Software Engineer by building a strong foundation in software engineering, algorithms, Linux, and robotics technologies.
 
 ---
 
-## 🚀 Future Technologies
+## 📚 Next Technologies
 
 - ROS 2
 - OpenCV
 - Gazebo
-- SLAM
 - Computer Vision
+- SLAM
 
 ---
 
-## 📈 2026 Goals
+## 💡 Current Focus
 
-- Complete DSA in C++
-- Learn Linux and Git deeply
-- Build robotics software projects
-- Contribute consistently on GitHub
+- Solving DSA problems
+- Learning modern C++
+- Mastering Linux
+- Building consistent GitHub projects
 
 ---
 
-⭐ Thanks for visiting my profile!
+Thanks for visiting my profile! ⭐
 
 
