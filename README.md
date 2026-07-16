@@ -2,7 +2,7 @@
 
 ## 🎓 About Me
 
-- 🎓 B.Tech CSE Student
+- 🎓 B.Tech CSE Student(3rd Semster)
 - 🤖 Aspiring Robotics Software Engineer
 - 🇮🇳 India
 
